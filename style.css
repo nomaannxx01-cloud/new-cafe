@@ -1,0 +1,375 @@
+*{
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+}
+.master{
+    width: 100%;
+    height: 100vh;
+    background-image: url("./1.jpg");
+    background-size: cover;
+    background-position: center;
+    image-rendering: pixelated;
+    background-repeat: no-repeat;
+}
+.main{
+    display: flex;
+    color: #eee;
+    width: 100%;
+    position: fixed;
+    background-color: rgba(46, 21, 10, 0.6);
+    /* display: flex; */
+    justify-content: space-between;
+    height: 12vh;
+    align-items: center;
+
+}
+img{
+    width: 90%;
+    /* padding: 10px 20px; */
+    margin-left: 50px;
+    margin-top: 8px;
+    /* background-color: aqua; */
+
+}
+.main li{
+    color: #eee;
+    font-size: 22px;
+    border-bottom: black;
+}
+ul{
+    display: flex;
+    width: 50%;
+    /* background-color: antiquewhite; */
+    justify-content: space-around;
+    align-items: center;
+    color: rgb(255, 255, 255);
+    font-size: 20px;
+    list-style: none;
+    /* font-border: 1px solid black; */
+ 
+}
+
+li:hover{
+        color: aqua;
+
+}
+
+button{
+    background-color: rgb(112, 255, 243);
+    color: rgb(23, 22, 22);
+    height: 45px;
+    width: 10%;
+    border-radius: 20px;
+    font-size: 15px;
+    border-style: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* padding: 5px 6px; */
+    margin-right: 50px;
+}
+button:hover{
+    color: white;
+    background-color: black;
+}
+.section{
+    width: 100%;
+    height: 10vh;
+    display: flex;
+    justify-content: space-around;
+    margin-top: 20px;
+    background-color: rgb(252, 255, 208);
+    border-bottom: #4a2414;
+
+    /* background-color: rgb(206, 138, 138); */
+} 
+.section1{
+    width: 100%;
+    height: 10vh;
+    display: flex;
+    flex-direction: row;
+    background-color: rgb(252, 255, 208);
+}
+    
+    h1{
+     font-size: 46px;
+    margin-left: 50px;
+    margin-right: 50px;
+    margin-top: 20px;
+}
+.basket-btn{
+    margin-left: 900px;
+    margin-top: 40px;
+    /* background-color: blue; */
+    background-color: rgb(93, 64, 39);
+    margin-top: 15px;
+color: #eee;
+}
+.section1{
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    height: 100vh;
+}
+.name{
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    background-color: rgb(82, 16, 16);
+    font-size: 20px;
+    color: rgb(0, 0, 0);
+    justify-content: space-around;
+    background-color: rgb(252, 255, 208);
+}
+.drink-btn{
+    width: 100%;
+    background-color: rgb(207, 167, 134);
+    margin-bottom: 20px;
+    margin-top: 40px;
+    font-weight: 550;
+    color: rgb(255, 255, 255);
+
+}
+.drink-btn:hover{
+    background-color: rgb(97, 62, 47);
+}
+.coffee-grid{
+    width:100%;
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    background:#feffcd;
+    gap:25px;
+    margin-top:60px;
+}
+
+.coffee-card{
+    background:#fff;
+    border:2px solid #eee;
+    padding:18px;
+    text-align:center;
+    transition: 0.3s;
+
+}
+
+.coffee-card:hover{
+    transform:translateY(-8px);
+    box-shadow:0 10px 20px rgba(0,0,0,.1);
+}
+
+.coffee-card img{
+    width:200px;
+    border-image: fill;
+    transition: 0.3s;
+    height:180px;
+    object-fit: fill;
+    margin-right: 50px;
+}
+
+.coffee-card img:hover{
+    transform: translateY(-10px)
+}
+.coffee-card h3{
+    margin-top:12px;
+    color:#4a2414;
+    font-size:20px;
+}
+
+.coffee-card p{
+    color:#888;
+    font-size:14px;
+    margin:8px 0 18px;
+}
+
+.price{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.price span{
+    font-size:20px;
+    font-weight:700;
+    color:#4a2414;
+    margin-left: 150px;
+}
+
+.price button{
+    background:#d8b8a2;
+    border:none;
+    color:white;
+    padding:8px 18px;
+    border-radius:20px;
+    cursor:pointer;
+}
+
+.price button:hover{
+    background:#b07b58;
+}
+.more{
+    align-items: center;
+    display: flex;
+    margin-top: 30px;
+    align-items: center;
+    text-align: center;
+    /* background-color: #ffd7c6; */
+    height: 100vh;
+    margin-left: 670px;
+    color: aquamarine;
+}
+.more-btn{
+    display: flex;
+    align-items: center;
+    width: 20%;
+}
+.more-btn:hover{
+    background: #ff9494;
+}
+
+.new-drink{
+    width:100%;
+    min-height:500px;
+    margin-top:210px;
+    background:#f9cdd2;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:60px 80px;
+    box-sizing:border-box;
+    flex-wrap:wrap;
+}
+
+.left{
+    width:50%;
+}
+
+.left h2{
+    font-size:70px;
+    color:#fff;
+    font-weight:800;
+    line-height:1;
+}
+
+.left h2 span{
+    font-size:30px;
+    font-family:cursive;
+    font-weight:400;
+}
+
+.left h1{
+    font-size:95px;
+    color:#4b1d10;
+    line-height:1;
+    margin-bottom:30px;
+}
+
+.left h3{
+    font-size:38px;
+    color:#4b1d10;
+    margin-bottom:15px;
+}
+
+.left p{
+    width:420px;
+    color:#444;
+    line-height:1.7;
+    margin-bottom:40px;
+}
+
+.features{
+    display:flex;
+    gap:50px;
+    border-top:1px solid #4b1d10;
+}
+
+.features h4{
+    font-size:42px;
+    color:#4b1d10;
+}
+
+.features p{
+    margin:0;
+    font-weight:bold;
+}
+
+.features span{
+    color:#555;
+    font-size:15px;
+}
+
+.right{
+    width:45%;
+    position:relative;
+    text-align:center;
+}
+.right img{
+    transition: 0.3s;
+}
+.right img:hover{
+    transform: translateY(-15px);
+}
+
+.price h2{
+    font-size:60px;
+    color:#4b1d10;
+    margin-bottom:5px;
+}
+
+.price del{
+    font-size:28px;
+    color:#8b6a6a;
+}
+
+.coffee{
+    width:340px;
+    height:100%;
+    border-radius:10%;
+
+    margin-top:20px;
+    background-color: #ffc1c8;
+}
+
+.coconut{
+    width:220px;
+    position:absolute;
+    bottom:-30px;
+    left:40px;
+}
+footer{
+    width: 100%;
+    font-size: 18px;
+    height: 10vh;
+    align-items: center;
+    justify-content: center;
+    background-color: rgb(62, 41, 13);
+    color: #ffc3dd;
+    padding-left: 350px;
+    padding-top: 15px;
+}
+footer h2{
+    font-size: 20px;
+    margin-left: 300px;
+}
+
+@media(max-width:720px){
+
+.new-drink{
+    flex-direction:column;
+    text-align:center;
+    padding:50px 20px;
+}
+
+.left,
+.right{
+    width:100%;
+}
+
+.left p{
+    width:100%;
+}
+
+.features{
+    justify-content:center;
+    flex-wrap:wrap;
+}
+}
